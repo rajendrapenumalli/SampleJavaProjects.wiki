@@ -5,5 +5,5 @@ Welcome to the SampleJavaProjects wiki!
 
 
 ### Restapidocs
-https://github.com/jamescooke/restapidocs
-https://github.com/mindhaq/restapi-versioning-spring
+* https://github.com/jamescooke/restapidocs
+* https://github.com/mindhaq/restapi-versioning-spring
